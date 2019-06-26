@@ -5,3 +5,6 @@ The dataset is described in the paper:
 * Lussana, C., Tveito, O. E., Dobler, A., and Tunheim, K.: seNorge_2018, daily precipitation and temperature datasets over Norway, Earth Syst. Sci. Data Discuss., https://doi.org/10.5194/essd-2019-43, in review, 2019.
 
 currently under review for publication on the journal Earth System Science Data.
+
+Examples
+--------
