@@ -6,6 +6,9 @@ The dataset is described in the paper:
 
 currently under review for publication on the journal Earth System Science Data.
 
+
+**Your feedback is important** it helps us improving the datasets. Something strange in the data? Open an [issue](https://github.com/metno/seNorge_docs/issues)!
+
 Examples
 --------
 
