@@ -8,3 +8,10 @@ currently under review for publication on the journal Earth System Science Data.
 
 Examples
 --------
+
+Example Visualization. TG field for 01 July 1980. The lateral panels show the seNorge_2018 temperature (gray) and the observed temperature (blue).
+
+![Fig1](https://github.com/metno/seNorge_docs/blob/master/figures/seNorge2018_TG_19800701.png)
+
+Example Visualization. Annual total precipitation for year 1980. The lateral panels show the precipitation projected onto the x and y axes.
+
