@@ -4,3 +4,4 @@
 * [[seNorge_2018]]
    * [[Variables]]
    * [[Data stores]]
+   * [[Changelog]]
