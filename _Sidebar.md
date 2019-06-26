@@ -2,3 +2,5 @@
 * [[seNorge ver 1]]
 * [[seNorge ver 2]]
 * [[seNorge_2018]]
+   * [[Variables]]
+   * [[Data stores]]
