@@ -1,0 +1,13 @@
+
+* [Latest production](http://thredds.met.no/thredds/catalog/senorge/seNorge_2018/Latest/catalog.html) or "daily updates"
+   * Latest 90 days
+   * Data sources: the Norwegian Meteorological Institute’s Climate Database, the Swedish Meteorological and Hydrological Institute Open Data API, the Finnish Meteorological Institute open data API.
+
+* [Archive, version 18.12](http://thredds.met.no/thredds/catalog/senorge/seNorge_2018/Archive/catalog.html)  
+   * 1 file per year. 
+   * Historical Archive version 18.12
+      * date of creation: Dec 2018
+      * Data sources: the Norwegian Meteorological Institute’s Climate Database, European Climate Assessment and Dataset (ECA&D).
+   * Provisional archives for 2018 and 2019
+       * Years 2018 and 2019 files includes the provisional analyses.
+       * The plan is to prepare a seNorge2018 archive version 19.12 by the end of 2019 with a stable historical archive for 1957-2018.
