@@ -1,3 +1,8 @@
+General
+=======
+
+   * variable names are changed to new standards (similar to E-OBS)
+
 Temperature 
 ===========
 
