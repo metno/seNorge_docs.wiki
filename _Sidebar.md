@@ -6,4 +6,5 @@
    * [[Data stores]]
    * [[File format]]
    * [[Production]]
+   * [[More docs]]
    * [[Changelog]]
