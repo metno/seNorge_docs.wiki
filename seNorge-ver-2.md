@@ -13,9 +13,14 @@ Your feedback is important it helps us improving the datasets. Something strange
 
 Contacts: Cristian Lussana / mailto: cristian.lussana@met.no
 
-Example
--------
+Examples
+--------
 
-TEMP1d field for 1 January 2015. The inset in the upper-left corner shows TEMP1d as a function of elevation for the Oslo fjord area and surroundings (i.e. the region indicated by the rectangle in the map): observations are shown as black dots, background at grid points as cyan dots, analysis at grid points as blue dots.
+**TEMP1d** field for 1 January 2015. The inset in the upper-left corner shows TEMP1d as a function of elevation for the Oslo fjord area and surroundings (i.e. the region indicated by the rectangle in the map): observations are shown as black dots, background at grid points as cyan dots, analysis at grid points as blue dots.
 
 ![Fig01](https://github.com/metno/seNorge_docs/blob/master/figures/seNorge2_example.png)
+
+
+**PREC1d** field for 24 November 2014.
+
+![Fig02](https://github.com/metno/seNorge_docs/blob/master/figures/seNorge2_PREC1d_example.png)
