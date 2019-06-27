@@ -14,5 +14,3 @@ Scientific Articles not in peer-reviewed Journals
 
 Conference Presentations
 ------------------------
-
-* 
