@@ -7,7 +7,7 @@ The dataset is described in the journal papers:
 
 seNorge2 sub-versions are:
 
-* version 2.1 
+* version 2.1. Time range is 1957 to 2015 and it includes [ECA&D](https://www.ecad.eu) as a data source.
 
 Your feedback is important it helps us improving the datasets. Something strange in the data? Open an issue!
 
