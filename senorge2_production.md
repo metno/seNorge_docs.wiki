@@ -1,0 +1,1 @@
+The seNorge2 productions run on a daily and hourly basis.
