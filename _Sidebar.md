@@ -1,4 +1,5 @@
 * [[Overview|https://github.com/metno/seNorge_docs/wiki]]
+* [[News]]
 * [[seNorge_2018]]
    * [[Variables]]
    * [[Data stores]]
