@@ -1,1 +1,1 @@
-* 2019-06-27. Cristian L. seNorge_2018. TX and TN included in the daily updates [here](http://thredds.met.no/thredds/catalog/senorge/seNorge_2018/Latest/catalog.html) from 2019-06-24 onwards . See also Issue 1 on the corresponding Archive file.
+* 2019-06-27. Cristian L. seNorge_2018. TX and TN included in the daily updates [here]
