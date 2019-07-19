@@ -1,3 +1,3 @@
 * 2019-07-19. Cristian L. seNorge_2018 climate indices available on thredds [here](https://github.com/metno/seNorge_docs/wiki/Data-stores)
-* 2019-07-02. Cristian L. seNorge2 and seNorge_2018. Problems with downloading observations from MET Norway's climate database
-* 2019-06-27. Cristian L. seNorge_2018. TX and TN included in the daily updates
+* 2019-07-02. Cristian L. seNorge2 and seNorge_2018. Problems with downloading observations from MET Norway's climate database.
+* 2019-06-27. Cristian L. seNorge_2018. TX and TN included in the daily updates.
