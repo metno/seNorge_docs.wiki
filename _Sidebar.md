@@ -14,4 +14,5 @@
    * [[Production|https://github.com/metno/seNorge_docs/wiki/senorge2_production]]
    * [[More docs|https://github.com/metno/seNorge_docs/wiki/senorge2_more_docs]]
    * [[Changelog|https://github.com/metno/seNorge_docs/wiki/senorge2_changelog]]
+   * [[Known Issues|https://github.com/metno/seNorge_docs/wiki/senorge2_knownissues]]
 * [[seNorge ver 1]]
