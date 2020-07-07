@@ -1,4 +1,8 @@
-seNorge_2018 is a collection of observational gridded datasets over Norway for: daily total precipitation; daily mean, maximum and minimum temperatures. The time period covers 1957 to 2017, and the data are presented over a high-resolution terrain-following grid with 1 km spacing.
+seNorge_2018 is a collection of observational gridded datasets over Norway for: daily total precipitation; daily mean, maximum and minimum temperatures.
+
+The data are presented on a high-resolution terrain-following grid with 1 km spacing. The coordinate reference system is Universal Transverse Mercator, zone 33.
+
+The time period covered by the datasets begins the 1st of January 1957 and continues to the present day.
 
 The dataset is described in the paper:
 
