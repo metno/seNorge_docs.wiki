@@ -2,6 +2,8 @@ seNorge_2018 is a collection of observational gridded datasets over Norway for: 
 
 * Lussana, C., Tveito, O. E., Dobler, A., and Tunheim, K.: seNorge_2018, daily precipitation, and temperature datasets over Norway, Earth Syst. Sci. Data, 11, 1531–1551, https://doi.org/10.5194/essd-11-1531-2019, 2019.
 
+The data sources are: the Norwegian Meteorological Institute’s Climate Database, the Swedish Meteorological and Hydrological Institute Open Data API, the Finnish Meteorological Institute open data API. In addition, the daily data provided by the European Climate Assessment & Dataset project (https://www.ecad.eu, we acknowledge the data providers in the ECA&D project. Klein Tank, A.M.G. and Coauthors, 2002. Daily dataset of 20th-century surface air temperature and precipitation series for the European Climate Assessment. Int. J. of Climatol.,22, 1441-1453).
+
 The data are presented on a high-resolution terrain-following grid with 1 km spacing. The coordinate reference system is Universal Transverse Mercator, zone 33.
 
 The time period covered by the datasets begins the 1st of January 1957 (1957-01-01) and continues to the present day. seNorge_2018 datasets can be divided into two archives: an _historical_ archive and an _operational_ archive. 
