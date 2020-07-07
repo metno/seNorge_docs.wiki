@@ -3,7 +3,7 @@ Scientific Articles in peer-reviewed Journals
 
 Main Reference
 
-* Lussana, C., Tveito, O. E., Dobler, A., and Tunheim, K.: seNorge_2018, daily precipitation and temperature datasets over Norway, Earth Syst. Sci. Data Discuss., https://doi.org/10.5194/essd-2019-43, in review, 2019.
+* Lussana, C., Tveito, O. E., Dobler, A., and Tunheim, K.: seNorge_2018, daily precipitation, and temperature datasets over Norway, Earth Syst. Sci. Data, 11, 1531–1551, https://doi.org/10.5194/essd-11-1531-2019, 2019.
 
 Conference Presentations
 ------------------------
