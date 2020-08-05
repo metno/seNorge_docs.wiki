@@ -50,4 +50,5 @@ Lustre (for MET Norway's internal use only)
 | operational archive version 18.12 |  /lustre/storeB/project/metkl/senorge2/archive/seNorge_2018 |
 | historical archive version 18.12 | /lustre/storeB/project/metkl/senorge2/archive/seNorge_2018_v18_12/archive_1957_2017 |
 
+See also the README file at /lustre/storeB/project/metkl/senorge2/archive/seNorge_2018_v20_05
 
