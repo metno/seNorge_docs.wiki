@@ -13,4 +13,4 @@ Operational archive
 
 | date | author | description |
 |------|--------|-------------|
-| 2020-07-07 | Cristian Lussana | TEST | 
+| 2020-08-10 | Cristian Lussana | version 20.05 replaces version 18.12 | 
