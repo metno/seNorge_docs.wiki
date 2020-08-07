@@ -1,6 +1,8 @@
-seNorge_2018 is a collection of observational gridded datasets over Norway for: daily total precipitation; daily mean, maximum and minimum temperatures. The tag "2018" indicates that the statistical models used for spatial analysis (and the corresponding code) has been developed in 2018. The dataset is described in the paper:
+seNorge_2018 is a collection of observational gridded datasets over Norway for: daily total precipitation; daily mean, maximum and minimum temperatures. The tag "2018" indicates that the statistical models used for spatial analysis (and the corresponding code) has been developed in 2018. The methods used are described in the paper:
 
 * Lussana, C., Tveito, O. E., Dobler, A., and Tunheim, K.: seNorge_2018, daily precipitation, and temperature datasets over Norway, Earth Syst. Sci. Data, 11, 1531–1551, https://doi.org/10.5194/essd-11-1531-2019, 2019.
+
+and 
 
 The data sources are: the Norwegian Meteorological Institute’s Climate Database, the Swedish Meteorological and Hydrological Institute Open Data API, the Finnish Meteorological Institute open data API. In addition, the daily data provided by the European Climate Assessment & Dataset project (https://www.ecad.eu, we acknowledge the data providers in the ECA&D project. Klein Tank, A.M.G. and Coauthors, 2002. Daily dataset of 20th-century surface air temperature and precipitation series for the European Climate Assessment. Int. J. of Climatol.,22, 1441-1453).
 
