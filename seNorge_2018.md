@@ -1,8 +1,4 @@
-seNorge_2018 is a collection of observational gridded datasets over Norway for: daily total precipitation; daily mean, maximum and minimum temperatures. The tag "2018" indicates that the statistical models used for spatial analysis (and the corresponding code) has been developed in 2018. The methods used are described in the paper:
-
-* Lussana, C., Tveito, O. E., Dobler, A., and Tunheim, K.: seNorge_2018, daily precipitation, and temperature datasets over Norway, Earth Syst. Sci. Data, 11, 1531–1551, https://doi.org/10.5194/essd-11-1531-2019, 2019.
-
-and 
+seNorge_2018 is a collection of observational gridded datasets over Norway for: daily total precipitation; daily mean, maximum and minimum temperatures. The tag "2018" indicates that the statistical models used for spatial analysis (and the corresponding code) has been developed in 2018.
 
 The data sources are: the Norwegian Meteorological Institute’s Climate Database, the Swedish Meteorological and Hydrological Institute Open Data API, the Finnish Meteorological Institute open data API. In addition, the daily data provided by the European Climate Assessment & Dataset project (https://www.ecad.eu, we acknowledge the data providers in the ECA&D project. Klein Tank, A.M.G. and Coauthors, 2002. Daily dataset of 20th-century surface air temperature and precipitation series for the European Climate Assessment. Int. J. of Climatol.,22, 1441-1453).
 
@@ -13,6 +9,19 @@ The _historical_ archive includes data from 1957-01-01 to a date in the recent p
 The _operational_ archive is updated every day based on the data of the last few days. 
 
 The dissemination of seNorge_2018 open data is based on two channels. The historical archives are made available through [Zenodo](https://zenodo.org). The continuous time series of gridded datasets resulting from the merging of the most recent version of the historical archive and the operational archive are made available through [MET Norway's THREDDS Data Server](https://thredds.met.no).
+
+Two versions of the historical archive have been published:
+
+* version 20.05 (May 2020)
+* version 18.12 (Dec 2018)
+
+The methods used and the dataset version 18.12 are described in the paper:
+
+* Lussana, C., Tveito, O. E., Dobler, A., and Tunheim, K.: seNorge_2018, daily precipitation, and temperature datasets over Norway, Earth Syst. Sci. Data, 11, 1531–1551, https://doi.org/10.5194/essd-11-1531-2019, 2019.
+
+and version 20.05 is described in the report:
+
+* Lussana, C.: seNorge observational gridded datasets. seNorge_2018, version 20.05. MET report No. 07/20, 2020. [arxiv copy](https://arxiv.org/abs/2008.02021)
 
 
 **Your feedback is important** it helps us improving the datasets. Something strange in the data? Open an [issue](https://github.com/metno/seNorge_docs/issues)!
