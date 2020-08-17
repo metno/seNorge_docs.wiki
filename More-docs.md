@@ -5,6 +5,11 @@ Main Reference
 
 * Lussana, C., Tveito, O. E., Dobler, A., and Tunheim, K.: seNorge_2018, daily precipitation, and temperature datasets over Norway, Earth Syst. Sci. Data, 11, 1531–1551, https://doi.org/10.5194/essd-11-1531-2019, 2019.
 
+Scientific Reports not peer-reviewed
+------------------------------------
+
+* Lussana, C.: seNorge observational gridded datasets. seNorge_2018, version 20.05. MET report No. 07/2020. Available [here, MET](https://www.met.no/publikasjoner/met-report) and [here, arxiv](https://arxiv.org/abs/2008.02021)
+
 Conference Presentations
 ------------------------
 
