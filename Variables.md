@@ -1,5 +1,5 @@
 
-Historical Archive / Operational updates version 20.05 (available on Zenodo, click on the DOIs)
+Historical Archive / Operational updates version 20.05 (historical archive available on Zenodo, click on the DOIs)
 ----------------------------------------------------------------------------------
 
 | VAR | nc | description | Time period | DOI | daily updates |  unit |
@@ -28,4 +28,4 @@ Notes
 
 * "nc" is the abbreviation used in the netcdf files
 * The observations undergo an automatic quality control procedure [TITAN](https://github.com/metno/TITAN).
-* The precipitation observations are adjusted for the wind-induced undercatch
+* The precipitation observations are adjusted for the wind-induced undercatch, unless otherwise specified.
