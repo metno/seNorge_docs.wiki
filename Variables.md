@@ -1,5 +1,5 @@
 
-Historical Archive version 20.05 (available on Zenodo, click on the DOIs)
+Historical Archive / Operational updates version 20.05 (available on Zenodo, click on the DOIs)
 ----------------------------------------------------------------------------------
 
 | VAR | nc | description | Time period | DOI | daily updates |  unit |
