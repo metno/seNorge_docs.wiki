@@ -18,4 +18,7 @@ Conference Presentations
 Related Documents
 -----------------
 
+* Cristian Lussana. 2020-09-18. presentation of seNorge_2018 version 20.05 held at NVE [link](https://doi.org/10.6084/m9.figshare.12974249.v1) 
+
+
 * Jan Magnusson [Analysis of seNorge precipitation data](https://github.com/jannefiluren/senorge_analysis) Indirect evaluation of seNorge products for hydrological applications 
