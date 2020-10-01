@@ -4,11 +4,11 @@ The data sources are: the Norwegian Meteorological Institute’s Climate Databas
 
 The data are presented on a high-resolution terrain-following grid with 1 km spacing. The coordinate reference system is Universal Transverse Mercator, zone 33.
 
-The time period covered by the datasets begins the 1st of January 1957 (1957-01-01) and continues to the present day. seNorge_2018 datasets can be divided into two archives: an _historical_ archive and an _operational_ archive. 
-The _historical_ archive includes data from 1957-01-01 to a date in the recent past. The historical archive is re-built periodically. Then, a new version of the archive is created and new DOIs are assigned to the corresponding datasets.
+The time period covered by the datasets begins the 1st of January 1957 (1957-01-01) and continues to the present day. seNorge_2018 datasets is divided into two archives: an _historical_ archive and an _operational_ archive. 
+The _historical_ archive includes data from 1957-01-01 to a date in the recent past. The historical archive is re-built periodically. When a new version of the archive is created, new DOIs are assigned to the corresponding datasets.
 The _operational_ archive is updated every day based on the data of the last few days. 
 
-The dissemination of seNorge_2018 open data is based on two channels. The historical archives are made available through [Zenodo](https://zenodo.org). The continuous time series of gridded datasets resulting from the merging of the most recent version of the historical archive and the operational archive are made available through [MET Norway's THREDDS Data Server](https://thredds.met.no).
+There are two dissemination channels. The historical archives are made available through [Zenodo](https://zenodo.org). The continuous time series of gridded datasets resulting from the merging of the most recent version of the historical archive and the operational archive are made available through [MET Norway's THREDDS Data Server](https://thredds.met.no).
 
 Two versions of the historical archive have been published:
 
