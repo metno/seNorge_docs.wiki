@@ -1,5 +1,6 @@
 | date | author | description |
 |------|--------|-------------|
+| 2020-10-01 | CL | seNorge_2018 climate indices based on ver. 20.05 available [link](https://thredds.met.no/thredds/catalog/senorge/seNorge_2018/indices/version_20.05/catalog.html) |
 | 2020-09-18 | CL | presentation of seNorge_2018 version 20.05 available [link](https://doi.org/10.6084/m9.figshare.12974249.v1) |
 | 2020-08-27 | CL | [seNorge_2018 Latest](https://thredds.met.no/thredds/catalog/senorge/seNorge_2018/Latest/catalog.html) Added symbolic links to today and yesterday files |
 | 2020-08-10 | CL | [seNorge_2018 ver. 20.05](https://github.com/metno/seNorge_docs/wiki/seNorge_2018)  version 20.05 replaces version 18.12 both in the historical archive and as the operational (latest) source of data available on thredds |
