@@ -12,6 +12,11 @@ tg <- nc$var[[6]]
 data <- ncvar_get( nc, tg )
 print(data)
 nc_close(nc)
+
+# Want to read more than one file, then loop over a list of files
+# e.g. files from 2021-01-01 to 2021-01-10
+files<-paste0("https://thredds.met.no/thredds/dodsC/senorge/seNorge_2018/Latest/seNorge2018_",format(seq(as.POSIXct("2021-01-01",format="%Y-%m-%d"),as.POSIXct("2021-01-10",format="%Y-%m-%d"),by="1 day"),format="%Y%m%d"),".nc")
+print(files)
 ```
 
 seNorge_2018 Archive (see also the manual of the R-package ncdf4):
