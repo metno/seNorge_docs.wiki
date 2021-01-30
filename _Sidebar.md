@@ -17,3 +17,4 @@
    * [[Changelog|https://github.com/metno/seNorge_docs/wiki/senorge2_changelog]]
    * [[Known issues|https://github.com/metno/seNorge_docs/wiki/senorge2_knownissues]]
 * [[seNorge ver 1]]
+* [[Data Access]]
