@@ -4,6 +4,7 @@ version 20.05
 
 | issue | Acknowledgement | 
 |-------|-----------------|
+| There are 20 grid points -small clumps of cells disconnected from the main domain- located along the coast outside Nordland and Utsira that always have precipitation equal to 0 mm. They should be masked out from the precipitation fields. | Thanks to Wai Kwok Wong |
 | files on Zenodo -all variables- have duplicate dates for 1965. Time steps for 1957-1964 and 1966-2019 are ok. The time steps from 1965-01-01 to 1965-12-31 are repeated twice (730 steps instead of 365: 1965-01-01 to 1965-12-31 are followed by a repetition of 1965-01-01 to 1965-12-31) | Thanks to Yongmei Gong |
 
 version 18.12
