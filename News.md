@@ -1,5 +1,6 @@
 | date | author | description |
 |------|--------|-------------|
+| 2021-07-02 | CL | seNorge_2018 ver. 21.0x into production. |
 | 2021-03-09 | CL | seNorge2, minor variations in the netCDF files (should not be a problem for the users).  |
 | 2021-02-04 | CL | Roadmap to seNorge_2018 version 21.05 (updated to December 2020). Production begins 31-05-2021. Dataset ready by 31-07-2021. Documentation ready by 31-08-2021 |
 | 2020-10-01 | CL | seNorge_2018 climate indices based on ver. 20.05 available [link](https://thredds.met.no/thredds/catalog/senorge/seNorge_2018/indices/version_20.05/catalog.html) |
