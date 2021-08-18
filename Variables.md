@@ -1,4 +1,4 @@
-NOT READY YET -- Historical Archive / Operational updates version 21.09 (historical archive available on Zenodo, click on the DOIs)
+Historical Archive / Operational updates version 21.09 (historical archive available on Zenodo, click on the DOIs)
 ----------------------------------------------------------------------------------
 
 | VAR | nc | description | Time period | DOI | daily updates |  unit |
