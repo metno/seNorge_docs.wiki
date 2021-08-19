@@ -1,6 +1,7 @@
 | date | author | description |
 |------|--------|-------------|
-| 2021-08-18 | CL | seNorge_2018 ver. 21.09 Archive 1957-2020 available on Zenodo [](). |
+| 2021-08-19 | CL | version 21.09 replaces version 20.05 both in the historical archive and as the operational (latest) source of data available on thredds. |
+| 2021-08-18 | CL | seNorge_2018 ver. 21.09 Archive 1957-2020 available on [Zenodo](https://github.com/metno/seNorge_docs/wiki/Variables). |
 | 2021-08-17 | CL | seNorge_2018 ver. 21.09 into production. Ready in September 2021. |
 | 2021-03-09 | CL | seNorge2, minor variations in the netCDF files (should not be a problem for the users).  |
 | 2021-02-04 | CL | Roadmap to seNorge_2018 version 21.05 (updated to December 2020). Production begins 31-05-2021. Dataset ready by 31-07-2021. Documentation ready by 31-08-2021 |
