@@ -10,8 +10,9 @@ The _operational_ archive is updated every day based on the data of the last few
 
 There are two dissemination channels. The historical archives are made available through [Zenodo](https://zenodo.org). The continuous time series of gridded datasets resulting from the merging of the most recent version of the historical archive and the operational archive are made available through [MET Norway's THREDDS Data Server](https://thredds.met.no).
 
-Two versions of the historical archive have been published:
+Three versions of the historical archive have been published:
 
+* version 21.09 (September 2021)
 * version 20.05 (May 2020)
 * version 18.12 (Dec 2018)
 
@@ -22,6 +23,8 @@ The methods used and the dataset version 18.12 are described in the paper:
 and version 20.05 is described in the report:
 
 * Lussana, C.: seNorge observational gridded datasets. seNorge_2018, version 20.05. MET report No. 07/20, 2020. [arxiv copy](https://arxiv.org/abs/2008.02021)
+
+version 21.09 will be described in a similar report.
 
 
 **Your feedback is important** it helps us improving the datasets. Something strange in the data? Open an [issue](https://github.com/metno/seNorge_docs/issues)!
