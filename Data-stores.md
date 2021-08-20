@@ -21,8 +21,8 @@ Lustre (for MET Norway's internal use only)
 
 | data source | path |
 |-------------|-------------|
-| operational archive version 21.09 | /lustre/storeA/project/metkl/senorge2/archive/seNorge_2018_v21_09/operational |
-| historical archive version 21.09 | /lustre/storeA/project/metkl/senorge2/archive/seNorge_2018_v21_09/archive |
+| operational archive version 21.09 | /lustre/storeB/project/metkl/senorge2/archive/seNorge_2018_v21_09/operational |
+| historical archive version 21.09 | /lustre/storeB/project/metkl/senorge2/archive/seNorge_2018_v21_09/archive |
 | operational archive version 20.05 | /lustre/storeA/project/metkl/senorge2/archive/seNorge_2018_v20_05/operational |
 | historical archive version 20.05 | /lustre/storeA/project/metkl/senorge2/archive/seNorge_2018_v20_05/archive_1957_2019 |
 
