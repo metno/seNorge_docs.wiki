@@ -1,5 +1,6 @@
 | date | author | description |
 |------|--------|-------------|
+| 2021-09-06 | CL | version 21.09 climate indices available on thredds. |
 | 2021-08-19 | CL | version 21.09 replaces version 20.05 both in the historical archive and as the operational (latest) source of data available on thredds. |
 | 2021-08-18 | CL | seNorge_2018 ver. 21.09 Archive 1957-2020 available on [Zenodo](https://github.com/metno/seNorge_docs/wiki/Variables). |
 | 2021-03-09 | CL | seNorge2, minor variations in the netCDF files (should not be a problem for the users).  |
