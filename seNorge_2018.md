@@ -10,9 +10,9 @@ The _operational_ archive is updated every day based on the data of the last few
 
 There are two dissemination channels. The historical archives are made available through [Zenodo](https://zenodo.org). The continuous time series of gridded datasets resulting from the merging of the most recent version of the historical archive and the operational archive are made available through [MET Norway's THREDDS Data Server](https://thredds.met.no).
 
-Three versions of the historical archive have been published:
+Three main versions of the historical archive have been published:
 
-* version 21.09 (September 2021) + version 21.10 (October 2021) that fixes an issue on daily minimum and maximum temperatures
+* version 21.09 (September 2021) & version 21.10 (October 2021). Ver. 21.10 fixes an issue of ver. 21.09 daily minimum and maximum temperatures.
 * version 20.05 (May 2020)
 * version 18.12 (Dec 2018)
 
