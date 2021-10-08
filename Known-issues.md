@@ -1,9 +1,10 @@
 
-version 21.09
---------------
+versions 21.09 - 21.10
+----------------------
 
 | issue | Acknowledgement | 
 |-------|-----------------|
+| TX, TN, TXa, TNa, TXb, TNb version 21.09. Observations over Finland are used with the wrong timestamps (mismatch of 1 day). The issue has been fixed in version 21.10, which is available only for these variables. | CL |
 
 
 version 20.05
