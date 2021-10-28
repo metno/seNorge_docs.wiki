@@ -24,7 +24,9 @@ and version 20.05 is described in the report:
 
 * Lussana, C.: seNorge observational gridded datasets. seNorge_2018, version 20.05. MET report No. 07/20, 2020. [arxiv copy](https://arxiv.org/abs/2008.02021)
 
-version 21.09 will be described in a similar report.
+version 21.09 is described in the report:
+
+* Lussana, C.: seNorge observational gridded datasets. seNorge_2018, version 21.09. MET report No. 07/21, 2021. [MET report](https://www.met.no/publikasjoner/met-report)
 
 
 **Your feedback is important** it helps us improving the datasets. Something strange in the data? Open an [issue](https://github.com/metno/seNorge_docs/issues)!
