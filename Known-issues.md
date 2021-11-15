@@ -4,6 +4,7 @@ versions 21.09 - 21.10
 
 | issue | Acknowledgement | 
 |-------|-----------------|
+| when using seNorge_2018 files with cdo, users get the following error "Error (cdf_put_att_double): NetCDF: Not a valid data type or _FillValue type mismatch". The solution is described [here](https://code.mpimet.mpg.de/boards/1/topics/8099), where they suggest to use: "ncatted -a _FillValue,UTM_Zone_33,d,, -a proj4_params,UTM_Zone_33,c,c,"+proj=utm +zone=33 +datum=WGS84 +units=m +no_defs +ellps=WGS84 +towgs84=0,0,0" filename" | CL |
 | TX, TN, TXa, TNa, TXb, TNb version 21.09. Observations over Finland are used with wrong timestamps (mismatch of 1 day). The issue has been fixed in version 21.10, which is available only for these variables. ver. 21.10 T min/max variables are listed in the [table](https://github.com/metno/seNorge_docs/wiki/Variables) and they are available from [thredds](https://github.com/metno/seNorge_docs/wiki/Data-stores)  | CL |
 
 
