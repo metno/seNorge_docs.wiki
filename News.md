@@ -1,5 +1,6 @@
 | date | author | description |
 |------|--------|-------------|
+| 2022-06-07 | CL | Added new products: return levels and percentiles. Revised wiki-pages. |
 | 2021-12-20 | CL | seNorge2/seNorge_2018 RR (operational) Modified thresholds for one of the quality checks (the buddy check), such that the quality control is more tolerant to large deviations. |
 | 2021-11-09 | CL | Rerun on the climate indices for temperature completed. The new files are available on thredds. |
 | 2021-10-28 | CL | Report on seNorge_2018 ver. 21.09/21.10 ready. (see [MET report N.07-2021](https://www.met.no/publikasjoner/met-report)). The rerun on the climate indices for temperature is ongoing. |
