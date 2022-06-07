@@ -1,11 +1,20 @@
-MET Norway's THREDDS server
+Table of Contents
+
+* [MET Norway THREDDS server](#thredds)
+* [Zenodo](#zenodo)
+* [Lustre](#lustre)
+
+THREDDS
 ----------------------------
+MET Norway THREDDS server
 
 | directory | description |
 |-----------|-------------|
 | [Archive](https://thredds.met.no/thredds/catalog/senorge/seNorge_2018/Archive/catalog.html) | 1 file per year. From 1957 to 2020: Historical Archive version 21.09. From 2021 onward: operational (provisional) archive. Daily updates. |
 | [Latest](https://thredds.met.no/thredds/catalog/senorge/seNorge_2018/Latest/catalog.html) | 1 file per day. Latest 90 days. Daily updates. Symbolic links to today and yesterday files (seNorge2018_today.nc and seNorge2018_yesterday.nc) |
 | [indices](https://thredds.met.no/thredds/catalog/senorge/seNorge_2018/indices/catalog.html) | source: Historical Archive version 21.09. 1 file per index. Climate Indices recommended by the CCl/CLIVAR/JCOMM Expert Team on Climate Change Detection and Indices ([ETCCDI](http://www.clivar.org/organization/etccdi/etccdi.php)). More details on the calculation of the indices can be found [here](http://surfobs.climate.copernicus.eu/userguidance/indicesdictionary.php). ETCCDI indices are avaialble for previous seNorge_2018 versions. |
+| [version_20.05](https://thredds.met.no/thredds/catalog/senorge/seNorge_2018/version_20.05/catalog.html) | Historical archive for version 20.05 |
+| [version_18.12](https://thredds.met.no/thredds/catalog/senorge/seNorge_2018/version_18.12/catalog.html) | Historical archive for version 18.12 |
 
 
 Zenodo
@@ -16,16 +25,14 @@ The available versions are listed in the [Variables](https://github.com/metno/se
 The datasets can be accessed by clicking on the corresponding DOI.
 
 
-Lustre (for MET Norway's internal use only)
+Lustre 
 -------------------------------------------
+for MET Norway's internal use only
 
 | data source | path |
 |-------------|-------------|
+| seNorge_2018 | /lustre/storeB/project/metkl/senorge2/thredds/seNorge/seNorge_2018 |
 | operational archive version 21.09 | /lustre/storeB/project/metkl/senorge2/archive/seNorge_2018_v21_09/operational |
 | historical archive version 21.09 | /lustre/storeB/project/metkl/senorge2/archive/seNorge_2018_v21_09/archive |
 | historical archive version 20.05 | /lustre/storeA/project/metkl/senorge2/archive/seNorge_2018_v20_05/archive_1957_2019 |
-
-version 18.12 is available only via thredds.
-
-
-
+| historical archive version 18.12 | /lustre/storeA/project/metkl/senorge2/archive/seNorge_2018_v18_12/archive_1957_2017 |
