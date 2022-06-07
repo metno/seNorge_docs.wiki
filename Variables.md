@@ -75,6 +75,8 @@ In conclusion, the variables RRQ, TGQ, TXQ, TNQ would like to define percentile 
 Return levels
 ------------------------------------------------------------
 
+THIS IS AN EXPERIMENTAL PRODUCT, it can change at any time without notice (Cristian Lussana, 2022-06-07).
+
 Return levels for daily precipitation totals based on version 20.05.
 
 | VAR | nc | description | Reference time period | file | daily updates |  unit |
