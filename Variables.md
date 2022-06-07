@@ -1,5 +1,14 @@
-Historical Archive / Operational updates version 21.09(21.10) (historical archive available on Zenodo, click on the DOIs)
+Table of Contents
+
+* [Historical Archive 2021](#historical-archive-2021)
+* [Historical Archive 2020](#historical-archive-2020)
+* [Historical Archive 2018](#historical-archive-2018)
+* [Notes](#notes)
+
+
+Historical Archive 2021
 ----------------------------------------------------------------------------------
+Operational updates version 21.09(21.10) (historical archive available on Zenodo, click on the DOIs)
 
 | VAR | nc | description | Time period | DOI | daily updates |  unit |
 |-----|----|-------------|------------------------------|-------------|---------------|-------|
@@ -14,8 +23,9 @@ Historical Archive / Operational updates version 21.09(21.10) (historical archiv
 | RR  | rr | Daily total of precipitation (precipitation day definition: yesterday at 06 UTC / today at 06 UTC)  | 1957-2020 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5205515.svg)](https://doi.org/10.5281/zenodo.5205515) | 2021-01-01, today | mm/day |
 | RRa | rra | Daily total of precipitation without adjustment for the wind undercatch | 1957-2020 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5205515.svg)](https://doi.org/10.5281/zenodo.5205515) | none | mm/day |
 
-Historical Archive / Operational updates version 20.05 (historical archive available on Zenodo, click on the DOIs)
+Historical Archive 2020
 ----------------------------------------------------------------------------------
+Archive version 20.05 (available on Zenodo, click on the DOIs)
 
 | VAR | nc | description | Time period | DOI | daily updates |  unit |
 |-----|----|-------------|------------------------------|-------------|---------------|-------|
@@ -28,8 +38,9 @@ Historical Archive / Operational updates version 20.05 (historical archive avail
 | RR alt | rra | Daily total of precipitation without adjustment for the wind undercatch | 1957-2019 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.3923703.svg)](https://doi.org/10.5281/zenodo.3923703) | none | mm/day |
 
 
-Historical Archive version 18.12 (produced in December 2018)
+Historical Archive 2018
 ------------------------------------------------------------
+Archive version 18.12 (available on Zenodo, click on the DOIs)
 
 | VAR | nc | description | Time period | DOI | daily updates |  unit |
 |-----|----|-------------|------------------------------|-------------|---------------|-------|
