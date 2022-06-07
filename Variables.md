@@ -1,13 +1,10 @@
-Table of Contents
-
-* [Historical Archive 2021](#historical-archive-2021)
-* [Historical Archive 2020](#historical-archive-2020)
-* [Historical Archive 2018](#historical-archive-2018)
-* [Climate indices](#climate-indices)
-* [Percentiles](#percentiles)
-* [Return levels](#return-levels)
-* [Notes](#notes)
-
+[Historical Archive 2021](#historical-archive-2021)<br>
+[Historical Archive 2020](#historical-archive-2020)<br>
+[Historical Archive 2018](#historical-archive-2018)<br>
+[Climate indices](#climate-indices)<br>
+[Percentiles](#percentiles)<br>
+[Return levels](#return-levels)<br>
+[Notes](#notes)<br>
 
 Historical Archive 2021
 ----------------------------------------------------------------------------------
@@ -63,8 +60,10 @@ THIS IS AN EXPERIMENTAL PRODUCT, it can change at any time without notice (Crist
 
 Percentile classes for daily aggregated values. Based on the reference time period 1991-2020 and version 21.09.
 Summary of the calculation procedure for today's percentile class of one daily variable (RR, TG, TX or TN)
-* First step, Calculation of the percentiles. We consider the 30-year time period from 1991-2020. Then, we consider a time window of 30 days centered on the same date as today's date over the 30-year reference period. We have a total of: 30 days x 30 years = 900 days (or 900 gridded fields) as the database for the calculation of percentiles. The percentiles are computed gridpoint-by-gridpoint on this database of gridded fields. Precipitation is considered only when the daily amount is higher than 1 mm and, as a consequence, the number of samples is usually much less than 900 predictions. Note that in order to optimize the computational time, the reference percentiles were prepared in advance but not for all days. For each month, we have used the days: 01 (1st), 05 (5th), 10, 15, 20, 25, 28; then, we use the day of the month closest to today.
-* Second step, Regionalization. The percentiles obtained from seNorge_2018 for daily variables are more significant in climatic terms if aggregated over regions rather than presented as gridpoint-by-gridpoint comparisons. For this reasons, the temperature variables TGQ, TXQ and TNQ at each gridpoint represent the average of the percentiles of the gridpoints in a square neighborhood of 50 x 50 gridpoints centered on that gridpoint. The regionalization for precipitation is different, because we have less samples. 
+* First step, Calculation of the percentiles. We consider the 30-year time period from 1991-2020. Then, we consider a time window of 30 days centered on the same date as today's date over the 30-year reference period. We have a total of: 30 days x 30 years = 900 days (or 900 gridded fields) as the database for the calculation of percentiles. The percentiles are computed gridpoint-by-gridpoint on this database of gridded fields. Precipitation is considered only when the daily amount is higher than 1 mm and, as a consequence, the number of samples is usually less than 900 predictions. We will refer to these percentiles as gridpoint-percentiles in the following. Note that in order to optimize the computational time, the reference percentiles were prepared in advance but not for all days. For each month, we have used the days: 01 (1st), 05 (5th), 10, 15, 20, 25, 28; then, we use the day of the month closest to today.
+* Second step, Regionalization. The percentiles obtained from seNorge_2018 for daily variables are more significant in climatic terms if aggregated over regions rather than presented as gridpoint-by-gridpoint comparisons. For this reasons, the percentile classes for temperature TGQ, TXQ and TNQ at each gridpoint represent the average of the gridpoint-percentiles in a squared neighborhood of 51 x 51 gridpoints centered on that gridpoint (i.e. corresponding to 50 x 50 km²). The regionalization for precipitation is different, because: i) the expected distribution of daily values is different between precipitation and temperatures, especially for the "ticker" tail of precipitation ii) we have less samples for precipitation than for temperature. For each gridpoint: we consider 100 random cells in a squared neighborhood of 51 x 51 gridpoints centered on that gridpoint (i.e. 50 x 50 km²); we compare today's precipitation value with the percentiles of the 100 cells, we have 100 possible percentile classes and we temporarily assign the lower class to that point; RRQ is the average of the provisional percentile classes in a squared neighborhood of 25 x 25 gridpoints centered on that gridpoint. 
+
+In conclusion, the variables RRQ, TGQ, TXQ, TNQ would like to define percentile classes for fairly extensive events, i.e. approximately 50 x 50 km², and we would like to try to avoid that the observations measured by one or a few stations (which may not be present in the reference period) decisively determine the percentile class in one point.
 
 | VAR | nc | description | Reference time period | DOI | daily updates |  unit |
 |-----|----|-------------|------------------------------|-------------|---------------|-------|
