@@ -8,6 +8,7 @@ Main Reference
 Scientific Reports not peer-reviewed
 ------------------------------------
 
+* Lussana, C.: seNorge observational gridded datasets. seNorge_2018, versions 21.09 and 21.10.  MET report No. 07/2021. Available [here, MET](https://www.met.no/publikasjoner/met-report)
 * Lussana, C.: seNorge observational gridded datasets. seNorge_2018, version 20.05. MET report No. 07/2020. Available [here, MET](https://www.met.no/publikasjoner/met-report) and [here, arxiv](https://arxiv.org/abs/2008.02021)
 
 Conference Presentations
