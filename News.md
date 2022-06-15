@@ -1,5 +1,6 @@
 | date | author | description |
 |------|--------|-------------|
+| 2022-06-15 | CL | Roadmap to seNorge_2018 version 22.xx (updated to June 2022). Production has started. Dataset ready by 31-08-2022. Documentation ready by 31-10-2022. |
 | 2022-06-07 | CL | Added new products: return levels and percentiles. Revised wiki-pages. |
 | 2021-12-20 | CL | seNorge2/seNorge_2018 RR (operational) Modified thresholds for one of the quality checks (the buddy check), such that the quality control is more tolerant to large deviations. |
 | 2021-11-09 | CL | Rerun on the climate indices for temperature completed. The new files are available on thredds. |
