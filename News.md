@@ -1,5 +1,6 @@
 | date | author | description |
 |------|--------|-------------|
+| 2022-08-22 | CL | seNorge_2018 version 22.09 is available via thredds (archive updated to December 2021; Operational version from 2022-01-01). |
 | 2022-07-07 | CL | seNorge2/seNorge_2018 RR (operational) Modified thresholds for one of the quality checks (SCT), such that the quality control is more tolerant to large deviations and better suited for small scale convection. |
 | 2022-06-17 | CL | seNorge_2018 RR (operational) Modified settings for two quality controls sct and sct_dual, such that the quality control performs better for the summer season. The change applies from 1st of June 2022. |
 | 2022-06-15 | CL | Roadmap to seNorge_2018 version 22.xx (updated to June 2022). Production has started. Dataset ready by 31-08-2022. Documentation ready by 31-10-2022. |
