@@ -1,6 +1,6 @@
 | date | author | description |
 |------|--------|-------------|
-| 2022-10-05 | CL | seNorge_2018 version 22.09 Operational production has been extended back to the 1st of September 2021. The station blacklist (i.e. stations not used for the operational production) has been updated in the last few days. |
+| 2022-10-05 | CL | seNorge_2018 version 22.09 Operational production has been extended back to the 1st of September 2021. The station blacklist (i.e. stations not used for the operational production) has been updated in the last few days. Following the update of the blacklist, we made a rerun of seNorge_2018 version 22.09 Operational production from 2021-09-01 to 2022-10-04. The reruns have modified the files in   |
 | 2022-08-22 | CL | seNorge_2018 version 22.09 is available via thredds (archive updated to December 2021; Operational version from 2022-01-01). |
 | 2022-07-07 | CL | seNorge2/seNorge_2018 RR (operational) Modified thresholds for one of the quality checks (SCT), such that the quality control is more tolerant to large deviations and better suited for small scale convection. |
 | 2022-06-17 | CL | seNorge_2018 RR (operational) Modified settings for two quality controls sct and sct_dual, such that the quality control performs better for the summer season. The change applies from 1st of June 2022. |
