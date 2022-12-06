@@ -1,6 +1,10 @@
-versions 22.09 - 21.10
-----------------------
+versions 22.09
+--------------
 
+| issue | Acknowledgement | 
+|-------|-----------------|
+| in some of the files the attribute for "version" is set to 21.xx  | LB |
+| the RR files on lustre/archive have time units set to "days", while it should be "hours"  | LB |
 
 versions 21.09 - 21.10
 ----------------------
