@@ -9,7 +9,7 @@
    * [[Changelog]]
    * [[Known issues]]
 * [[seNorge_snow]]
-   * [[Variables]]
+   * [[Variables|https://github.com/metno/seNorge_docs/wiki/senorgesnow_variables]]
    * [[Data stores]]
    * [[File format]]
    * [[Production]]
