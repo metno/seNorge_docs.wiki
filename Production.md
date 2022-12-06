@@ -11,8 +11,8 @@ Daily updates
 | 07:45 UTC, 08:45 UTC , 09:45 UTC | RR | today |
 | 10:00 UTC | TN | yesterday |
 | 10:00 UTC | TX | yesterday |
-| 18:35 UTC, 19:35 UTC , 20:35 UTC | TN | today | 
-| 18:35 UTC, 19:35 UTC , 20:35 UTC | TX | today |
+| 18:35 UTC, 19:35 UTC , 21:35 UTC | TN | today | 
+| 18:35 UTC, 19:35 UTC , 21:35 UTC | TX | today |
 | 21:00 UTC | TG | 7 days ago |
 | 22:45 UTC | RR | 7 days ago |
 | 23:00 UTC | TX | 7 days ago |
