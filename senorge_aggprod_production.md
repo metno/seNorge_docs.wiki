@@ -26,15 +26,15 @@ Yearly updates
 -------------
 | file | time of production | 
 |------|--------------------|
-| seNorge2018_tg_yearly_yyyy.nc |10:05 UTC |
-| seNorge2018_tg_yearly_yyyy_devn19912020.nc |10:05 UTC |
-| seNorge2018_rr_yearly_yyyy.nc | 10:05 UTC |
-| seNorge2018_rr_yearly_yyyy_pdevn19912020.nc |10:05 UTC |
+| seNorge2018_tg_yearly_yyyy.nc | 08:30 UTC, 14:30 UTC, and 22:30 UTC |
+| seNorge2018_tg_yearly_yyyy_devn19912020.nc | 10:05 UTC, 15:05 UTC, and 23:05 UTC |
+| seNorge2018_rr_yearly_yyyy.nc | 08:30 UTC, 14:30 UTC, and 22:30 UTC |
+| seNorge2018_rr_yearly_yyyy_pdevn19912020.nc | 10:05 UTC, 15:05 UTC, and 23:05 UTC |
 
 
 Notes:
 
-* all files are published to thredds 10:15 UTC, 16:15 UTC and 23:15 UTC
+* all files are published to thredds **10:15 UTC,** **16:15 UTC** and **23:15 UTC**
 * the production runs in two parallel streams (store A and store B)
 * the final thredds archive is mirrored (store A and store B)
 * the production depends on input files from seNorge2018 v22.09 https://github.com/metno/seNorge_docs/wiki/Production
