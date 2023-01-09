@@ -12,7 +12,7 @@ Daily updates
 | seNorge2018_rr_mthsofar_yyyymmdd.nc | 08:45 UTC, 15:45 UTC, and 22:45 UTC |
 | seNorge2018_rr_mthsofar_yyyymmdd_pdevn19912020.nc | 09:05 UTC, 16:05 UTC, and 23:05 UTC | 
 
-Monthly updates
+Monthly updates (yyyy-mm-01)
 -------------
 
 | file | time of production | 
@@ -22,7 +22,7 @@ Monthly updates
 | seNorge2018_rr_monthly_yyyymm.nc | 08:35 UTC, 14:35 UTC, and 22:35 UTC |
 | seNorge2018_rr_monthly_yyyymm_pdevn19912020.nc | 09:15 UTC, 15:15 UTC, and 22:15 UTC | 
 
-Yearly updates
+Yearly updates (yyyy-01-01)
 -------------
 | file | time of production | 
 |------|--------------------|
