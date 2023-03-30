@@ -1,6 +1,6 @@
 [NetCDF](http://cfconventions.org) file format is used.
 
-Example of ncdump of a file (swepr_2022.nc from 20.12.2022) follows:
+Example of ncdump of a file (swepr_2022.nc) follows:
 
 ```
 netcdf swepr_2022 {
