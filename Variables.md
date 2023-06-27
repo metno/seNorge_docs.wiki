@@ -30,7 +30,7 @@ Historical Archive 2021
 Operational updates version 21.09(21.10) (historical archive available on Zenodo, click on the DOIs)
 
 | VAR | nc | description | Time period | DOI | daily updates |  unit |
-|-----|----|-------------|------------------------------|-------------|---------------|-------|
+|-----|----|-------------|-------------|-----|---------------|-------|
 | TG  | tg |Mean temperature (yesterday at 06 UTC / today at 06 UTC) | 1957-2020 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5205509.svg)](https://doi.org/10.5281/zenodo.5205509) | 2021-01-01, today| Celsius degrees |
 | TM  | tm |Mean temperature (today at 00 UTC / today at 24 UTC) | 1957-2020 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5216013.svg)](https://doi.org/10.5281/zenodo.5216013) | none | Celsius degrees |
 | TX  | tx | Maximum temperature consistent with TG/TN (yesterday at 18 UTC / today at 18 UTC) | 1957-2020 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5552961.svg)](https://doi.org/10.5281/zenodo.5552961) | 2021-01-01, today | Celsius degrees |
