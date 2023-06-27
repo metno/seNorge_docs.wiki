@@ -99,7 +99,7 @@ THIS IS AN EXPERIMENTAL PRODUCT, it can change at any time without notice (Crist
 Return levels for 1- and 3-day precipitation totals based on version 22.09. The files are updated when a new version of seNorge is released.
 
 | VAR | nc | description | Reference time period | file | unit |
-|-----|----|-------------|------------------------------|-------------|---------------|-------|
+|-----|----|-------------|-----------------------|------|------|
 | M5rr1d | M5 | 5-year return level for 1-day precipitation totals | 1991-2020 | [M5rr1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M5rr1d_seNorge2018_v2209_GEV_1991-2020.nc) | mm |
 | M10rr1d | M10 | 10-year return level for 1-day precipitation totals | 1991-2020 | [M10rr1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M10rr1d_seNorge2018_v2209_GEV_1991-2020.nc) | mm |
 | M50rr1d | M50 | 50-year return level for 1-day precipitation totals | 1991-2020 | [M50rr1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M50rr1d_seNorge2018_v2209_GEV_1991-2020.nc) | mm |
@@ -111,8 +111,8 @@ Return levels for 1- and 3-day precipitation totals based on version 22.09. The 
 
 Return levels for 1- and 3-day accumulated snow depth (fresh snow) based on seNorge snow model (using seNorge_2018 version 22.09 as input).
 
-| VAR | nc | description | Reference time period | file | daily updates |  unit |
-|-----|----|-------------|------------------------------|-------------|---------------|-------|
+| VAR | nc | description | Reference time period | file | unit |
+|-----|----|-------------|------------------------------|------|
 | M5sdfswx1d | M5 | 5-year return level for 1-day fresh snow depth | 1991-2020 | [M5sdfswx1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M5sdfswx1d_seNorge2018_v2209_GEV_1991-2020.nc) | cm |
 | M10sdfswx1d | M10 | 10-year return level for 1-day fresh snow depth | 1991-2020 | [M10sdfswx1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M10sdfswx1d_seNorge2018_v2209_GEV_1991-2020.nc) | cm |
 | M50sdfswx1d | M50 | 50-year return level for 1-day fresh snow depth | 1991-2020 | [M50sdfswx1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M50sdfswx1d_seNorge2018_v2209_GEV_1991-2020.nc) | cm |
