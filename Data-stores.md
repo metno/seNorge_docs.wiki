@@ -29,6 +29,10 @@ for MET Norway's internal use only
 | data source | path |
 |-------------|-------------|
 | seNorge_2018 | /lustre/storeB/project/metkl/senorge2/thredds/seNorge/seNorge_2018 |
+| operational archive version 23.09 | /lustre/storeB/project/metkl/senorge2/archive/seNorge_2018_v23_09/operational |
+| historical archive version 23.09 | /lustre/storeB/project/metkl/senorge2/archive/seNorge_2018_v23_09/archive |
+| operational archive version 22.09 | /lustre/storeB/project/metkl/senorge2/archive/seNorge_2018_v22_09/operational |
+| historical archive version 22.09 | /lustre/storeB/project/metkl/senorge2/archive/seNorge_2018_v22_09/archive |
 | operational archive version 21.09 | /lustre/storeB/project/metkl/senorge2/archive/seNorge_2018_v21_09/operational |
 | historical archive version 21.09 | /lustre/storeB/project/metkl/senorge2/archive/seNorge_2018_v21_09/archive |
 | historical archive version 20.05 | /lustre/storeA/project/metkl/senorge2/archive/seNorge_2018_v20_05/archive_1957_2019 |
