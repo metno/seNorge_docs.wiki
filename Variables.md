@@ -14,13 +14,13 @@ Operational updates version 23.09
 
 | VAR | nc | description | Time period | DOI | daily updates |  unit |
 |-----|----|-------------|------------------------------|-------------|---------------|-------|
-| TG  | tg |Mean temperature (yesterday at 06 UTC / today at 06 UTC) | 1957-2022 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6965866.svg)](https://doi.org/10.5281/zenodo.6965866) | 2023-01-01, today| Celsius degrees |
-| TX  | tx | Maximum temperature consistent with TG/TN (yesterday at 18 UTC / today at 18 UTC) | 1957-2022 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6965960.svg)](https://doi.org/10.5281/zenodo.6965960) | 2023-01-01, today | Celsius degrees |
-| TXa | txa | Maximum temperature without checking for consistency with TG/TM/TN  | 1957-2022 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6965959.svg)](https://doi.org/10.5281/zenodo.6965959) | none | Celsius degrees |
-| TN  | tn | Minimum temperature consistent with TG/TX  (yesterday at 18 UTC / today at 18 UTC) | 1957-2022 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6965929.svg)](https://doi.org/10.5281/zenodo.6965929) | 2023-01-01, today | Celsius degrees |
-| TNa | tna | Minimum temperature without checking for consistency with TG/TM/TX | 1957-2022 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6965922.svg)](https://doi.org/10.5281/zenodo.6965922) | none | Celsius degrees |
-| RR  | rr | Daily total of precipitation (precipitation day definition: yesterday at 06 UTC / today at 06 UTC)  | 1957-2022 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6965906.svg)](https://doi.org/10.5281/zenodo.6965906) | 2023-01-01, today | mm/day |
-| RRa | rra | Daily total of precipitation without adjustment for the wind undercatch | 1957-2022 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6965906.svg)](https://doi.org/10.5281/zenodo.6965906) | none | mm/day |
+| TG  | tg |Mean temperature (yesterday at 06 UTC / today at 06 UTC) | 1957-2022 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8254455.svg)](https://doi.org/10.5281/zenodo.8254455) | 2023-01-01, today| Celsius degrees |
+| TX  | tx | Maximum temperature consistent with TG/TN (yesterday at 18 UTC / today at 18 UTC) | 1957-2022 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8254492.svg)](https://doi.org/10.5281/zenodo.8254492) | 2023-01-01, today | Celsius degrees |
+| TXa | txa | Maximum temperature without checking for consistency with TG/TM/TN  | 1957-2022 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8254500.svg)](https://doi.org/10.5281/zenodo.8254500) | none | Celsius degrees |
+| TN  | tn | Minimum temperature consistent with TG/TX  (yesterday at 18 UTC / today at 18 UTC) | 1957-2022 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8254466.svg)](https://doi.org/10.5281/zenodo.8254466) | 2023-01-01, today | Celsius degrees |
+| TNa | tna | Minimum temperature without checking for consistency with TG/TM/TX | 1957-2022 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8254477.svg)](https://doi.org/10.5281/zenodo.8254477) | none | Celsius degrees |
+| RR  | rr | Daily total of precipitation (precipitation day definition: yesterday at 06 UTC / today at 06 UTC)  | 1957-2022 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8254460.svg)](https://doi.org/10.5281/zenodo.8254460) | 2023-01-01, today | mm/day |
+| RRa | rra | Daily total of precipitation without adjustment for the wind undercatch | 1957-2022 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8254460.svg)](https://doi.org/10.5281/zenodo.8254460) | none | mm/day |
 
 
 Historical Archive 2022
