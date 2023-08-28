@@ -91,6 +91,8 @@ Climate Change Indices. The definitions of the core indices can be found at [ETC
 Percentiles
 ------------------------------------------------------------
 
+***This product will be discontinued from version 23.09***
+
 THIS IS AN EXPERIMENTAL PRODUCT, it can change at any time without notice (Cristian Lussana, 2022-06-07).
 
 Percentile classes for daily aggregated values. Based on the reference time period 1991-2020 and version 21.09.
