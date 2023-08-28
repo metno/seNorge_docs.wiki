@@ -12,6 +12,7 @@ There are two dissemination channels. The historical archives are made available
 
 Four main versions of the historical archive have been published:
 
+* version 23.09 (September 2023)
 * version 22.09 (September 2022)
 * version 21.09 (September 2021) & version 21.10 (October 2021). Ver. 21.10 fixes an issue of ver. 21.09 daily minimum and maximum temperatures.
 * version 20.05 (May 2020)
