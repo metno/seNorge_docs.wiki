@@ -1,1 +1,1 @@
-Aggregated products from the seNorge2018 v22.09 observational gridded datasets for temperature and precipitation.
+Aggregated products from the seNorge2018 v22.09 (v23.09 from August 2023) observational gridded datasets for temperature and precipitation.
