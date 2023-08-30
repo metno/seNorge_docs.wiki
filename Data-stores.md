@@ -8,11 +8,11 @@ MET Norway THREDDS server
 
 | directory | description |
 |-----------|-------------|
-| [Archive](https://thredds.met.no/thredds/catalog/senorge/seNorge_2018/Archive/catalog.html) | 1 file per year. From 1957 to 2020: Historical Archive version 21.09. From 2021 onward: operational (provisional) archive. Daily updates. |
+| [Archive](https://thredds.met.no/thredds/catalog/senorge/seNorge_2018/Archive/catalog.html) | 1 file per year. From 1957 to 2022: Historical Archive version 23.09. From 2023 onward: operational (provisional) archive. Daily updates. |
 | [Latest](https://thredds.met.no/thredds/catalog/senorge/seNorge_2018/Latest/catalog.html) | 1 file per day. Latest 90 days. Daily updates. Symbolic links to today and yesterday files (seNorge2018_today.nc and seNorge2018_yesterday.nc) |
 | [indices](https://thredds.met.no/thredds/catalog/senorge/seNorge_2018/indices/catalog.html) | source: Historical Archive version 21.09. 1 file per index. Climate Indices recommended by the CCl/CLIVAR/JCOMM Expert Team on Climate Change Detection and Indices ([ETCCDI](http://www.clivar.org/organization/etccdi/etccdi.php)). More details on the calculation of the indices can be found [here](http://surfobs.climate.copernicus.eu/userguidance/indicesdictionary.php). ETCCDI indices are avaialble for previous seNorge_2018 versions. |
 | [return_levels](https://thredds.met.no/thredds/catalog/senorge/seNorge_2018/return_levels/catalog.html) | source: Historical Archive version 22.09. 1 file per return period. |
-| [percentiles](https://thredds.met.no/thredds/catalog/senorge/seNorge_2018/return_levels/catalog.html) | sources: percentile classes are based on the historical Archive version 21.09; daily updates use the operational runs. 1 file per day and variable. Daily updates. |
+
 
 Zenodo
 ------
