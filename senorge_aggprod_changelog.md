@@ -1,0 +1,1 @@
+Switch from SeNorge v22.09 to v23.09 from 1 August 2023
