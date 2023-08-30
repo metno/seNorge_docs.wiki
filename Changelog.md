@@ -4,6 +4,7 @@ Historical archives
 
 | dataset | reference | description |
 |---------|-----------|-------------|
+| ver. 23.09 | ver. 22.09 | Same methods and output variables. Update of the historical Archive. |
 | ver. 22.09 | ver. 21.09/10 | Same methods and output variables. Update of the historical Archive. |
 | ver. 21.09 | ver. 20.05 | More variables added in the historical archive: TM is the daily averaged value between 00-24 UTC; TXb and TNb are the daily max and min temperatures consistent with TM. The data sources used are the same, however more observations have been used. |
 | ver. 20.05 | ver. 18.12 | More variables added in the historical archive (alternative variables RRa, TXa, TNa). **Temperature** For each day, four different OI are performed, with four different values of the vertical decorrelation lengths defining the background error covariance matrix. Then, the four analysis are merged into a single one. **Precipitation** reference for the calculation of relative anomalies has changed. |
