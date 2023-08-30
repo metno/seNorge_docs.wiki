@@ -37,4 +37,4 @@ Notes:
 * all files are published to thredds **10:15 UTC,** **16:15 UTC** and **23:15 UTC**
 * the production runs in two parallel streams (store A and store B)
 * the final thredds archive is mirrored (store A and store B)
-* the production depends on input files from seNorge2018 v22.09 https://github.com/metno/seNorge_docs/wiki/Production
+* the production depends on input files from seNorge2018 v22.09 (v23.09 from August 2023) https://github.com/metno/seNorge_docs/wiki/Production
