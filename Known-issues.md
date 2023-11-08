@@ -1,3 +1,11 @@
+versions 23.09
+--------------
+
+| issue | Acknowledgement | 
+|-------|-----------------|
+| RR underestimates precipitation from 1957 to 2015. The correct dataset for RR is version 23.11 (in preparation)  | CL |
+
+
 versions 22.09
 --------------
 
