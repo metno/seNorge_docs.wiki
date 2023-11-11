@@ -1,7 +1,7 @@
-Job scheduler (version 20.05)
+Job scheduler (version 23.11)
 
-Daily updates
--------------
+Regular Daily updates
+---------------------
 
 | time | VAR | create the gridded field for ... | 
 |------|-----|-------------------------|
@@ -28,3 +28,4 @@ Additional tasks
 
 * each day, at 01:00 UTC, files older than 90 days are removed from the daily updates on thredds
 * each day, at 12:00 UTC and 23:00 UTC, the daily files for the current year are appended to the annual file in the Archive
+* If necessary, operational production may be rerun at irregular times throughout the day to eliminate any erroneous observations that might affect the spatial analysis.
