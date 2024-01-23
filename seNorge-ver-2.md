@@ -1,3 +1,5 @@
+# **NOTE: seNorge2 is no longer available via thredds.met.no. Please use seNorge_2018 or [MET Nordic analysis](https://github.com/metno/NWPdocs/wiki/MET-Nordic-dataset).**
+
 seNorge2 is a collection of observational gridded datasets over Norway for: daily total precipitation; daily mean temperature. The time period covers 1957 to the present day, and the data are presented over a high-resolution terrain-following grid with 1 km spacing.
 
 The dataset is described in the journal papers:
