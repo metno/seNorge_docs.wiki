@@ -1,5 +1,6 @@
 | date | author | description |
 |------|--------|-------------|
+| 2024-01-23 | CL | seNorge2 has been replaced by seNorge_2018 and MET Nordic Analysis and it is no longer available via thredds.met.no. |
 | 2023-11-11 | CL | seNorge_2018 version 23.11 has been released. |
 | 2023-11-08 | CL | seNorge_2018 version 23.09 daily precipitation has an issue for the period 1957 to 2015 that causes the model to underestimate precipitation, which is relevant if the daily fields are accumulated over the period of one year. We are fixing it and we are currently preparing version 23.11 for RR. |
 | 2023-08-28 | CL | seNorge_2018 version 23.09 is available via thredds (archive updated to December 2022; Operational version from 2023-01-01). |
