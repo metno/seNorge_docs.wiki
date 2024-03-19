@@ -112,33 +112,32 @@ In conclusion, the variables RRQ, TGQ, TXQ, TNQ would like to define percentile 
 Return levels
 ------------------------------------------------------------
 
-THIS IS AN EXPERIMENTAL PRODUCT, it can change at any time without notice (Cristian Lussana, 2022-06-07).
+THIS IS AN EXPERIMENTAL PRODUCT, it can change at any time without notice (Cristian Lussana, 2024-03-19).
 
-Return levels for 1- and 3-day precipitation totals based on version 22.09. The files are updated when a new version of seNorge is released.
+Return levels for 1-, 2-, 3-, 4- and 5-day precipitation totals based on version 23.09. The files are updated when a new version of seNorge is released.
 
-| VAR | nc | description | Reference time period | file | unit |
-|-----|----|-------------|-----------------------|------|------|
-| M5rr1d | M5 | 5-year return level for 1-day precipitation totals | 1991-2020 | [M5rr1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M5rr1d_seNorge2018_v2209_GEV_1991-2020.nc) | mm |
-| M10rr1d | M10 | 10-year return level for 1-day precipitation totals | 1991-2020 | [M10rr1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M10rr1d_seNorge2018_v2209_GEV_1991-2020.nc) | mm |
-| M50rr1d | M50 | 50-year return level for 1-day precipitation totals | 1991-2020 | [M50rr1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M50rr1d_seNorge2018_v2209_GEV_1991-2020.nc) | mm |
-| M100rr1d | M100 | 100-year return level for 1-day precipitation totals | 1991-2020 | [M100rr1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M100rr1d_seNorge2018_v2209_GEV_1991-2020.nc) | mm |
-| M5rr3d | M5 | 5-year return level for 3-day precipitation totals | 1991-2020 | [M5rr3d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M5rr3d_seNorge2018_v2209_GEV_1991-2020.nc) | mm |
-| M10rr3d | M10 | 10-year return level for 3-day precipitation totals | 1991-2020 | [M10rr3d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M10rr3d_seNorge2018_v2209_GEV_1991-2020.nc) | mm |
-| M50rr3d | M50 | 50-year return level for 3-day precipitation totals | 1991-2020 | [M50rr3d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M50rr3d_seNorge2018_v2209_GEV_1991-2020.nc) | mm |
-| M100rr3d | M100 | 100-year return level for 3-day precipitation totals | 1991-2020 | [M100rr3d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M100rr3d_seNorge2018_v2209_GEV_1991-2020.nc) | mm |
-
-Return levels for 1- and 3-day accumulated snow depth (fresh snow) based on seNorge snow model (using seNorge_2018 version 22.09 as input).
+Return levels for 1-, 2-, 3-, 4- and 5-day precipitation totals based on version 23.09. The files are updated when a new version of seNorge is released. In the table, X can be equal to 1,2,3,4,5.
 
 | VAR | nc | description | Reference time period | file | unit |
 |-----|----|-------------|-----------------------|------|------|
-| M5sdfswx1d | M5 | 5-year return level for 1-day fresh snow depth | 1991-2020 | [M5sdfswx1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M5sdfswx1d_seNorge2018_v2209_GEV_1991-2020.nc) | cm |
-| M10sdfswx1d | M10 | 10-year return level for 1-day fresh snow depth | 1991-2020 | [M10sdfswx1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M10sdfswx1d_seNorge2018_v2209_GEV_1991-2020.nc) | cm |
-| M50sdfswx1d | M50 | 50-year return level for 1-day fresh snow depth | 1991-2020 | [M50sdfswx1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M50sdfswx1d_seNorge2018_v2209_GEV_1991-2020.nc) | cm |
-| M100sdfswx1d | M100 | 100-year return level for 1-day fresh snow depth | 1991-2020 | [M100sdfswx1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M100sdfswx1d_seNorge2018_v2209_GEV_1991-2020.nc) | cm |
-| M5sdfswx3d | M5 | 5-year return level for 3-day fresh snow depth | 1991-2020 | [M5sdfswx3d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M5sdfswx3d_seNorge2018_v2209_GEV_1991-2020.nc) | cm |
-| M10sdfswx3d | M10 | 10-year return level for 3-day fresh snow depth | 1991-2020 | [M10sdfswx3d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M10sdfswx3d_seNorge2018_v2209_GEV_1991-2020.nc) | cm |
-| M50sdfswx3d | M50 | 50-year return level for 3-day fresh snow depth | 1991-2020 | [M50sdfswx3d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M50sdfswx3d_seNorge2018_v2209_GEV_1991-2020.nc) | cm |
-| M100sdfswx3d | M100 | 100-year return level for 3-day fresh snow depth | 1991-2020 | [M100sdfswx3d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_22.09/M100sdfswx3d_seNorge2018_v2209_GEV_1991-2020.nc) | cm |
+| M2rrXd | M2 | 2-year return level for X-day precipitation totals | 1991-2020 | [e.g.M2rr1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_23.09/M2rr1d_seNorge2018_v2309_GEV_1991-2020.nc) | mm |
+| M5rrXd | M5 | 5-year return level for X-day precipitation totals | 1991-2020 | [e.g.M5rr1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_23.09/M5rr1d_seNorge2018_v2309_GEV_1991-2020.nc) | mm |
+| M10rrXd | M10 | 10-year return level for X-day precipitation totals | 1991-2020 | [e.g.M10rr1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_23.09/M10rr1d_seNorge2018_v2309_GEV_1991-2020.nc) | mm |
+| M20rrXd | M20 | 20-year return level for X-day precipitation totals | 1991-2020 | [e.g.M20rr1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_23.09/M20rr1d_seNorge2018_v2309_GEV_1991-2020.nc) | mm |
+| M25rrXd | M25 | 25-year return level for X-day precipitation totals | 1991-2020 | [e.g.M25rr1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_23.09/M25rr1d_seNorge2018_v2309_GEV_1991-2020.nc) | mm |
+| M50rrXd | M50 | 50-year return level for X-day precipitation totals | 1991-2020 | [e.g.M50rr1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_23.09/M50rr1d_seNorge2018_v2309_GEV_1991-2020.nc) | mm |
+| M100rrXd | M100 | 100-year return level for X-day precipitation totals | 1991-2020 | [e.g.M100rr1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_23.09/M100rr1d_seNorge2018_v2309_GEV_1991-2020.nc) | mm |
+| M200rrXd | M200 | 200-year return level for X-day precipitation totals | 1991-2020 | [e.g.M200rr1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_23.09/M200rr1d_seNorge2018_v2309_GEV_1991-2020.nc) | mm |
+| M1000rrXd | M1000 | 1000-year return level for X-day precipitation totals | 1991-2020 | [e.g.M1000rr1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_23.09/M1000rr1d_seNorge2018_v2309_GEV_1991-2020.nc) | mm |
+
+Return levels for 1- and 3-day accumulated snow depth (fresh snow) based on seNorge snow model (using seNorge_2018 version 22.09 as input). In the table, Y can be equal to 1,3.
+
+| VAR | nc | description | Reference time period | file | unit |
+|-----|----|-------------|-----------------------|------|------|
+| M5sdfswxYd | M5 | 5-year return level for Y-day fresh snow depth | 1991-2020 | [e.g.M5sdfswx1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_23.09/M5sdfswx1d_seNorge2018_v2209_GEV_1991-2020.nc) | cm |
+| M10sdfswxYd | M10 | 10-year return level for Y-day fresh snow depth | 1991-2020 | [e.g.M10sdfswx1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_23.09/M10sdfswx1d_seNorge2018_v2209_GEV_1991-2020.nc) | cm |
+| M50sdfswxYd | M50 | 50-year return level for Y-day fresh snow depth | 1991-2020 | [e.g.M50sdfswx1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_23.09/M50sdfswx1d_seNorge2018_v2209_GEV_1991-2020.nc) | cm |
+| M100sdfswxYd | M100 | 100-year return level for Y-day fresh snow depth | 1991-2020 | [e.g.M100sdfswx1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_23.09/M100sdfswx1d_seNorge2018_v2209_GEV_1991-2020.nc) | cm |
 
 Reference:
 
