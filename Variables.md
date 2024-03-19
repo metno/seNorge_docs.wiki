@@ -143,14 +143,6 @@ Reference:
 
 *  Thea Roksvåg, Julia Lutz, Lars Grinde, Anita Verpe Dyrrdal, Thordis L. Thorarinsdottir, (2021) Consistent intensity-duration-frequency curves by post-processing of estimated Bayesian posterior quantiles, Journal of Hydrology, Volume 603, Part C, 127000, ISSN 0022-1694, https://doi.org/10.1016/j.jhydrol.2021.127000.
 
-Return levels for daily precipitation totals based on version 20.05.
-
-| VAR | nc | description | Reference time period | file | daily updates |  unit |
-|-----|----|-------------|------------------------------|-------------|---------------|-------|
-| M5rr1d | M5 | 5-year return level | 1991-2020 | [M5rr1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_20.05/M5rr1d_seNorge2018_v2005_GEV_1991-2020.nc) | - | mm |
-| M10rr1d | M10 | 10-year return level | 1991-2020 | [M10rr1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_20.05/M10rr1d_seNorge2018_v2005_GEV_1991-2020.nc) | - | mm |
-| M50rr1d | M50 | 50-year return level | 1991-2020 | [M50rr1d-nc](https://thredds.met.no/thredds/fileServer/senorge/seNorge_2018/return_levels/version_20.05/M50rr1d_seNorge2018_v2005_GEV_1991-2020.nc) | - | mm |
-
 Notes
 -----
 
