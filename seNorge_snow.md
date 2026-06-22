@@ -8,4 +8,4 @@ For snow model evaluation see https://www.the-cryosphere.net/6/1323/2012/tc-6-13
 
 **Your feedback is important** it helps us improve the datasets. Is something strange in the data? Open an [issue](https://github.com/metno/seNorge_docs/issues)!
 
-**Contact**: Line Båserud lineb@met.no
+**Contact**: senorge-produksjon@met.no
